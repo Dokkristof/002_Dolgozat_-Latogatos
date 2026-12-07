@@ -12,8 +12,8 @@ export interface Telepules {
   selector: 'app-telepulesek',
   standalone: true,
   imports: [],
-  templateUrl: './telepulesek.component.html',
-  styleUrl: './telepulesek.component.css'
+  templateUrl: './telepules-component.html',
+  styleUrl: './telepules-component.css'
 })
 export class TelepulesekComponent {
   telepulesek: Telepules[] = [

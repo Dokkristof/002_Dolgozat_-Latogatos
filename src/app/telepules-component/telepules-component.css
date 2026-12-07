@@ -1,0 +1,23 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.6rem;
+  border-bottom: 1px solid #d5ddd7;
+  text-align: left;
+}
+
+th {
+  background: #edf2ee;
+}
+
+tbody tr:nth-child(even) {
+  background: #f7f9f7;
+}
+
+.szam {
+  text-align: right;
+}

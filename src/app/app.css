@@ -1,0 +1,28 @@
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  background: #edf2ee;
+}
+
+.navbar a {
+  padding: 0 1rem;
+  color: #000000;
+  text-decoration: none;
+}
+
+.navbar a + a {
+  border-left: 1px solid #000000;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
