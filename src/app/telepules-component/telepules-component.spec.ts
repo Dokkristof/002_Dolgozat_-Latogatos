@@ -1,16 +1,16 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { TelepulesComponent } from './telepules-component';
+import { TelepulesekComponent } from './telepules-component';
 
-describe('TelepulesComponent', () => {
-  let component: TelepulesComponent;
-  let fixture: ComponentFixture<TelepulesComponent>;
+describe('TelepulesekComponent', () => {
+  let component: TelepulesekComponent;
+  let fixture: ComponentFixture<TelepulesekComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [TelepulesComponent],
+      imports: [TelepulesekComponent],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(TelepulesComponent);
+    fixture = TestBed.createComponent(TelepulesekComponent);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });
